@@ -1,0 +1,60 @@
+/* ==========================================================================
+   CNAM CMU — Design System Tokens (Fintech Institutionnel Épuré)
+   Palette officielle CNAM : Bleu #009DE0 · Orange #EF7F01 · Vert #009A44
+   Typographie : Gobold (Display) + Inter (UI) + JetBrains Mono (Codes/Montants)
+   ========================================================================== */
+
+:root {
+  /* Surfaces */
+  --ds-bg-canvas: #F7F9FB;
+  --ds-bg-surface: #FFFFFF;
+  --ds-bg-subtle: #F8FAFC;
+  --ds-bg-muted: #F1F5F9;
+
+  /* Borders */
+  --ds-border-subtle: #EEF2F6;
+  --ds-border-default: #E5E9F0;
+  --ds-border-strong: #CBD5E1;
+
+  /* Text / Ink */
+  --ds-ink-primary: #0F172A;
+  --ds-ink-secondary: #475569;
+  --ds-ink-muted: #64748B;
+  --ds-ink-subtle: #94A3B8;
+
+  /* Brand CNAM */
+  --ds-brand-50: #E6F6FD;
+  --ds-brand-100: #C2E9FA;
+  --ds-brand-600: #009DE0;
+  --ds-brand-700: #0084BD;
+  --ds-brand-900: #005F8C;
+
+  /* Accent Orange CNAM */
+  --ds-orange-50: #FFF5E8;
+  --ds-orange-600: #EF7F01;
+
+  /* Semantic Green CNAM */
+  --ds-success: #009A44;
+  --ds-success-bg: #ECFDF3;
+  --ds-success-border: #A7F3D0;
+
+  --ds-warning: #EF7F01;
+  --ds-warning-bg: #FFF5E8;
+  --ds-warning-border: #FAD3A5;
+
+  --ds-danger: #DC2626;
+  --ds-danger-bg: #FEF2F2;
+  --ds-danger-border: #FECACA;
+
+  /* Radii */
+  --ds-radius-sm: 6px;
+  --ds-radius-md: 8px;
+  --ds-radius-lg: 12px;
+  --ds-radius-xl: 16px;
+
+  /* Elevation */
+  --ds-shadow-xs: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --ds-shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.05), 0 1px 2px -1px rgba(15, 23, 42, 0.03);
+  --ds-shadow-md: 0 6px 20px -4px rgba(15, 23, 42, 0.08), 0 2px 6px -2px rgba(15, 23, 42, 0.04);
+  --ds-shadow-modal: 0 24px 48px -12px rgba(15, 23, 42, 0.18), 0 0 0 1px rgba(15, 23, 42, 0.06);
+}

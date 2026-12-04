@@ -1,0 +1,19 @@
+services:
+  frontend:
+    build:
+      context: .
+    container_name: cnam-cmu-frontend
+    working_dir: /app
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT}:80"
+    networks:
+      - cnam_network
+
+networks:
+  cnam_network:
+    driver: bridge
+    ipam:
+      config:
+        - subnet: ${APP_SUBNET}
+          gateway: ${APP_GATEWAY}
